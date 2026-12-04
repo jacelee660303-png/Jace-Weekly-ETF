@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-04 06:23 KST",
+ "generated_at": "2026-12-04 19:57 KST",
  "etfs": [
   {
    "ticker": "QQQ",
@@ -483,7 +483,7 @@
    "ticker": "EWY",
    "name": "Korea (MSCI)",
    "color": "#dc2626",
-   "cur": 155.13,
+   "cur": 155.19,
    "r1": 20.1,
    "r2": 13.5,
    "r3": 5.0,
